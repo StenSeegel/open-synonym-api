@@ -1,0 +1,1 @@
+# open-synonym-api
